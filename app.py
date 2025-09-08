@@ -15,7 +15,7 @@ except ImportError:
 import google.generativeai as genai
 
 # ---------------- Gemini API Config ---------------- #
-genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
+genai.configure(api_key=os.getenv("AIzaSyAbTyolZJnbbqncV_jBvK-larFCWbu7Cgw"))
 
 def get_gemini_response(input_text, pdf_content, prompt):
     model = genai.GenerativeModel("gemini-1.5-flash")
